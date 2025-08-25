@@ -3,6 +3,8 @@ Snake_Game
         Tile
             Food
                 Spawn
+                Poison
+                MildPoison
             Blank
             Snake
         Update

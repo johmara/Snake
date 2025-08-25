@@ -15,6 +15,8 @@ public class DataOfSquare {
         //Lets add the color to the arrayList
         C.add(Color.darkGray);// &line[Tile::Snake]
         C.add(Color.BLUE);    // &line[Food]
+        C.add(Color.RED);     // &line[Poison]
+        C.add(Color.YELLOW);     // &line[MildPoison]
         C.add(Color.white);   // &line[Playing_Area]
         square = new SquarePanel(C.get(color));
     }
